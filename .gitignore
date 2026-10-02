@@ -6,13 +6,10 @@ Thumbs.db
 *~
 
 # IDE
-.vscode/
 .idea/
 *.code-workspace
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -68,3 +65,4 @@ firebase.config.ts
 # Exclude research and scripts from repo
 research/
 scripts/
+config.bat
